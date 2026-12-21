@@ -375,3 +375,12 @@ Developed as an academic project with a focus on:
 
 ---
 
+## 👨‍💻 Author
+
+Swamiraj Deshpande
+
+Student | Computer Science and Engineering (AI & ML) at VIT Pune
+
+---
+
+⭐ If you find this project interesting, consider starring the repository.
