@@ -120,9 +120,7 @@ O((|V|+|E|)\log |V|)
 
 ## 🏗️ System Architecture
 
-The application follows a frontend-backend architecture with real-time communication.
-
-
+<img src="System Architecture - ResponLink.png" alt="System Architecture" width="800" style="border-radius: 8px; border: 1px solid #ddd; margin: 20px 0;"/>
 
 ---
 
