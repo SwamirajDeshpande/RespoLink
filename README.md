@@ -359,7 +359,9 @@ Developed as an academic project with a focus on:
 
 Swamiraj Deshpande
 
-Student | Computer Science and Engineering (AI & ML) at VIT Pune
+Student | Computer Science and Engineering (AI & ML) 
+
+Vishwakarma Institute of Technology, Pune
 
 ---
 
