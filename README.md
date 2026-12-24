@@ -122,25 +122,7 @@ O((|V|+|E|)\log |V|)
 
 The application follows a frontend-backend architecture with real-time communication.
 
-```mermaid
-flowchart TD
-    A[User / Guest] --> B[React Frontend]
-    C[Emergency Provider] --> B
-    D[Administrator] --> B
 
-    B --> E[Express Backend]
-    B <--> F[Socket.IO]
-
-    E --> G[Authentication & Authorization]
-    E --> H[Emergency Request Management]
-    E --> I[Provider Matching Engine]
-
-    I --> J[Dijkstra Routing Engine]
-    J --> K[OpenStreetMap Road Graph]
-
-    E --> L[SQLite Database]
-    F --> M[Real-Time Tracking & Notifications]
-```
 
 ---
 
